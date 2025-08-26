@@ -1,0 +1,24 @@
+.wrapper {
+  max-width: 400px;        /* Giới hạn độ rộng tối đa là 400px */
+  margin: 40px auto;       /* Canh giữa theo chiều ngang + cách trên dưới 40px */
+  padding: 20px;           /* Khoảng cách bên trong khung */
+  background: #1f2937;     /* Màu nền xám đậm */
+  border-radius: 12px;     /* Bo góc mềm mại */
+  text-align: center;      /* Căn chữ ra giữa */
+  color: white;            /* Màu chữ trắng */
+}
+
+.list {
+  list-style: none;        /* Bỏ dấu chấm (•) của danh sách */
+  padding: 0;              /* Xóa khoảng cách mặc định bên trong */
+  margin-top: 20px;        /* Tạo khoảng cách với tiêu đề */
+}
+
+.item {
+  background: #e0faff;     /* Nền xanh nhạt cho từng môn */
+  color: #111827;          /* Màu chữ gần đen */
+  margin: 10px 0;          /* Khoảng cách trên dưới giữa các ô */
+  padding: 12px;           /* Khoảng cách bên trong ô */
+  border-radius: 8px;      /* Bo tròn nhẹ các góc */
+  font-weight: 500;        /* Chữ hơi đậm một chút */
+}

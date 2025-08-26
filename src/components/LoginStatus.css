@@ -1,0 +1,42 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.message {
+  padding: 20px;
+  border-radius: 8px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.success {
+  background: #e6ffed;
+  border: 1px solid #00b300;
+}
+
+.warning {
+  background: #e6f3ff;
+  border: 1px solid #007bff;
+}
+
+.btn {
+  display: block;
+  margin: 15px auto 0;
+  padding: 8px 16px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn.login {
+  background: #007bff;
+  color: white;
+}
+
+.btn.logout {
+  background: #00b300;
+  color: white;
+}
